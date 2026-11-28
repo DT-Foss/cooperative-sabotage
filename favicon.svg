@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Cooperative Sabotage, Revisited">
+  <rect width="64" height="64" rx="10" fill="#FAF9F6"/>
+  <rect x="2" y="2" width="60" height="60" rx="8.5" fill="none" stroke="#E4DFD5" stroke-width="2"/>
+  <line x1="12" y1="44" x2="52" y2="44" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M12 40 L22 39 L27 33 L32 41 L37 15 L42 36 L47 28 L52 38" fill="none" stroke="#0E6B8C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="37" cy="15" r="4.2" fill="#C83E37"/>
+  <circle cx="47" cy="28" r="3" fill="#007F7F"/>
+  <rect x="12" y="48" width="16" height="3.5" rx="1.5" fill="#0E6B8C"/>
+  <rect x="31" y="48" width="9" height="3.5" rx="1.5" fill="#D98A1C"/>
+  <rect x="43" y="48" width="9" height="3.5" rx="1.5" fill="#C83E37"/>
+</svg>
